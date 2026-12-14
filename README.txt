@@ -1,0 +1,1 @@
+Open index.html locally. To publish on GitHub Pages, upload the contents of this folder to a public repository and enable Pages from its main branch root. No paid dependencies. Review public contact and client materials before publishing. Resume is printable HTML.
